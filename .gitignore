@@ -1,7 +1,7 @@
 # ── Agent workflow files (local-only, never tracked) ──────────
 /CLAUDE.md
 /workflow_status.md
-/workflow_status_archive.md
+/workflow_status_archive*.md
 /MEMORY.md
 /feedback_*.md
 /reference_*.md
