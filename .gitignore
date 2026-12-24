@@ -54,3 +54,6 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Internal status notes, kept on this PC only
+/PROJECT-STATUS.md

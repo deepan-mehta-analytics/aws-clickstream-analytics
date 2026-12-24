@@ -45,7 +45,7 @@ and which products make them leave after one click.
 [![DuckDB](https://img.shields.io/badge/DuckDB-1.5-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)](https://duckdb.org/)
 [![pytest](https://img.shields.io/badge/pytest-221_passing-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](tests/README.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/deepan-mehta-analytics/aws-clickstream-analytics/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/deepan-mehta-analytics/aws-clickstream-analytics/actions/workflows/ci.yml)
-[![Status](https://img.shields.io/badge/Status-T0_·_T1a_Verified_on_AWS_·_T1b_Built-brightgreen?style=for-the-badge)](PROJECT-STATUS.md)
+[![Status](https://img.shields.io/badge/Status-T0_·_T1a_Verified_on_AWS_·_T1b_Built-brightgreen?style=for-the-badge)](#-roadmap)
 [![Exam coverage](https://img.shields.io/badge/DEA--C01-26%2F120_shown-blue?style=for-the-badge)](docs/exam-guide-map.md)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
@@ -276,7 +276,6 @@ aws-clickstream-analytics/
 ├── Makefile                         ← working local targets; cloud, T1a and T1b owner targets say "owner-run only"
 ├── pyproject.toml                   ← package and pinned dependencies
 ├── .env.example                     ← placeholder configuration
-├── PROJECT-STATUS.md                ← phase-by-phase status
 └── LICENSE                          ← MIT
 ```
 
